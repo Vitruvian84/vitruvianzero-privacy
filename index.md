@@ -28,11 +28,11 @@ This data is not sent to the developer. Uninstalling the app deletes it.
 - **Your own provider** (the Xtream Codes server or M3U list you enter): the app sends it your credentials and requests so it can load your catalog and streams. Its privacy policy applies; the developer never sees this traffic.
 - **Trakt** (api.trakt.tv), only if you connect your Trakt account: the app sends and receives your watch history, watchlist and playback progress. Trakt's privacy policy applies. You can disconnect at any time from the app's settings.
 - **The Movie Database (TMDB) image servers**: the app loads posters and images from them; like any web request, this exposes your IP address to them.
-- **Google AdMob** (ads, in the Google Play version only): Google collects data such as your advertising ID, IP address, device information and ad interactions to serve and measure ads. In the European Economic Area and the UK the app asks for your consent first, and you can change your choice from the app's settings ("Privacy options"). Google's privacy policy applies.
+- **Google AdMob** (ads, in the Google Play version only): Google collects data such as your advertising ID, IP address (which can indicate your approximate location), ad interactions and crash and performance diagnostics, for advertising, analytics and fraud prevention. In the European Economic Area and the UK the app asks for your consent first, and you can change your choice from the app's settings ("Privacy options"). Google's privacy policy applies.
 - **Google Play Billing**: the "Remove ads" purchase is handled entirely by Google Play. The developer does not receive your payment details.
 
 ### What the app does not do
-- It has no analytics or crash-reporting service, and no account with the developer.
+- It has no analytics or crash-reporting service of its own, and no account with the developer. In the Google Play version, the ads SDK sends Google the diagnostic and measurement data described above.
 - It does not collect your location, contacts, photos or microphone input.
 - It does not sell your data.
 
@@ -62,11 +62,11 @@ Questi dati non vengono inviati allo sviluppatore. Disinstallando l'app vengono 
 - **Il tuo fornitore** (il server Xtream Codes o la lista M3U che inserisci): l'app gli invia le credenziali e le richieste per caricare catalogo e flussi. Vale la sua informativa; lo sviluppatore non vede questo traffico.
 - **Trakt** (api.trakt.tv), solo se colleghi il tuo account: l'app invia e riceve storico dei visti, watchlist e avanzamento. Vale l'informativa di Trakt. Puoi scollegarti in ogni momento dalle impostazioni.
 - **I server di immagini di The Movie Database (TMDB)**: l'app ne scarica locandine e immagini; come ogni richiesta web, espone loro il tuo indirizzo IP.
-- **Google AdMob** (pubblicità, solo nella versione di Google Play): Google raccoglie dati come ID pubblicitario, indirizzo IP, informazioni sul dispositivo e interazioni con gli annunci, per mostrarli e misurarli. Nello Spazio economico europeo e nel Regno Unito l'app chiede prima il tuo consenso, e puoi cambiare scelta dalle impostazioni («Opzioni privacy»). Vale l'informativa di Google.
+- **Google AdMob** (pubblicità, solo nella versione di Google Play): Google raccoglie dati come ID pubblicitario, indirizzo IP (da cui si può stimare la posizione approssimativa), interazioni con gli annunci e diagnostica di arresti e prestazioni, per pubblicità, analisi e prevenzione delle frodi. Nello Spazio economico europeo e nel Regno Unito l'app chiede prima il tuo consenso, e puoi cambiare scelta dalle impostazioni («Opzioni privacy»). Vale l'informativa di Google.
 - **Google Play Billing**: l'acquisto «Rimuovi pubblicità» è gestito interamente da Google Play. Lo sviluppatore non riceve i tuoi dati di pagamento.
 
 ### Cosa l'app non fa
-- Non ha servizi di analisi o di segnalazione dei crash, né un account presso lo sviluppatore.
+- Non ha servizi di analisi o di segnalazione dei crash propri, né un account presso lo sviluppatore. Nella versione di Google Play, l'SDK degli annunci invia a Google i dati diagnostici e di misurazione descritti sopra.
 - Non raccoglie posizione, contatti, foto o audio del microfono.
 - Non vende i tuoi dati.
 
